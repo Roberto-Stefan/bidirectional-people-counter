@@ -5,7 +5,7 @@
  * 
  * Projeto: Sistema de Contagem Bidirecional
  * Arquivo: Sistema_Contagem_Bidirecional_3636800.ino
- * Autor: Roberto Leonel Stefan
+ * Autor: Roberto L. Stefan
  * RU: 3636800
  * Data: 25/02/2026
  * Versão: 1.0
