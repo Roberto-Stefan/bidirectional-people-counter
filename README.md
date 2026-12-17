@@ -14,7 +14,7 @@ Este projeto implementa um **sistema de contagem bidirecional de pessoas** para 
 **Overview:** Bidirectional people counting system for closed environments with front and back entrances. Real-time display using multiplexed 7-segment displays, LED occupancy indicator, and reset button.
 
 **Prototype images:** see `prototype/` folder  
-**Demo video:** [YouTube Link](https://www.youtube.com/watch?v=mXwFLK2ADg8)  
+**Demo video:** [YouTube Link](https://youtu.be/yYv495y8tKU)  
 **Project presentation:** `project_presentation/Sistema_de_Contagem_Bidirecional_de_Pessoas.pptx`
 
 ---
