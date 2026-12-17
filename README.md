@@ -121,7 +121,7 @@ Este projeto implementa um **sistema de contagem bidirecional de pessoas** para 
 </p>
 
 
-**Vídeo de demonstração:** [YouTube Link](https://www.youtube.com/watch?v=mXwFLK2ADg8)  
+**Vídeo de demonstração:** [YouTube Link](https://youtu.be/yYv495y8tKU)  
 **Apresentação do projeto:** `project_presentation/Sistema_de_Contagem_Bidirecional_de_Pessoas.pptx`
 
 ---
