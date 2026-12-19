@@ -186,3 +186,7 @@ people-counter-arduino/
 * Sistemas de iluminação eficiente / Energy-efficient lighting  
 * Monitoramento de acesso / Access monitoring systems  
 * Automação predial / Smart building automation
+
+# Author / Autor
+
+Roberto L. Stefan - Electrical Engineering 
