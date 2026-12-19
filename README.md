@@ -187,6 +187,6 @@ people-counter-arduino/
 * Monitoramento de acesso / Access monitoring systems  
 * Automação predial / Smart building automation
 
-# Author / Autor
+### Author / Autor
 
 Roberto L. Stefan - Electrical Engineering 
