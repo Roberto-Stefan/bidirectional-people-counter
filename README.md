@@ -6,7 +6,7 @@ Este projeto implementa um **sistema de contagem bidirecional de pessoas** para 
 [![Platform Arduino](https://img.shields.io/badge/Platform-Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)](https://www.arduino.cc/)
 [![Language C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![Platform KiCad](https://img.shields.io/badge/Platform-KiCad-314CB6?style=for-the-badge&logo=kicad&logoColor=white)](https://www.kicad.org/)
-[![Demo YouTube](https://img.shields.io/badge/DEMO-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/yYv495y8tKU)
+[![Demo YouTube](https://img.shields.io/badge/DEMO-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/j4lngu4oeSk)
 ---
 
 ## 🇺🇸 English Version
@@ -14,7 +14,7 @@ Este projeto implementa um **sistema de contagem bidirecional de pessoas** para 
 **Overview:** Bidirectional people counting system for closed environments with front and back entrances. Real-time display using multiplexed 7-segment displays, LED occupancy indicator, and reset button.
 
 **Prototype images:** see `prototype/` folder  
-**Demo video:** [YouTube Link](https://youtu.be/yYv495y8tKU)  
+**Demo video:** [YouTube Link](https://youtu.be/j4lngu4oeSk)  
 **Project presentation:** `project_presentation/Sistema_de_Contagem_Bidirecional_de_Pessoas.pptx`
 
 ---
@@ -121,7 +121,7 @@ Este projeto implementa um **sistema de contagem bidirecional de pessoas** para 
 </p>
 
 
-**Vídeo de demonstração:** [YouTube Link](https://youtu.be/yYv495y8tKU)  
+**Vídeo de demonstração:** [YouTube Link](https://youtu.be/j4lngu4oeSk)  
 **Apresentação do projeto:** `project_presentation/Sistema_de_Contagem_Bidirecional_de_Pessoas.pptx`
 
 ---
